@@ -1,0 +1,320 @@
+{
+  "files": {
+    "apsp-1.txt": {
+      "bytes": 61400,
+      "lines": 5001,
+      "sha256": "1cea6c726497519634b2a7dbfbc24f4d14fe83d98f21c58060c95836d7576df7"
+    },
+    "apsp-2.txt": {
+      "bytes": 62486,
+      "lines": 5001,
+      "sha256": "3ca94cf548a05246fb832c6831f119b9c6ea6d9c1362578dae31c6460a34dbbd"
+    },
+    "apsp-3.txt": {
+      "bytes": 62312,
+      "lines": 4981,
+      "sha256": "f117b65d9f807b196b9111bae5d8fe41d4e82fa65b2e7c2ac41a07816d9784e4"
+    },
+    "clustering.txt": {
+      "bytes": 386437,
+      "lines": 33501,
+      "sha256": "87a6cb44d5809a7f3581ea13ef5fcfbcdf91b77f2906bf2ac20ac71ad45c1797"
+    },
+    "dijkstra.txt": {
+      "bytes": 29412,
+      "lines": 2501,
+      "sha256": "dc638f60ab21b64f480f89242e7eb509fb47557052ed7c6d10cd235a2b8ad697"
+    },
+    "huffman.txt": {
+      "bytes": 8116,
+      "lines": 1001,
+      "sha256": "1d6abc2bb95327ec75b95a796998bb8cd32c69ae4fdc34682f24e10d48c89270"
+    },
+    "inversions.txt": {
+      "bytes": 588895,
+      "lines": 100000,
+      "sha256": "7546f4210f3f996b909709232e8d80aec54800f1094b39e221f23797661b0a9e"
+    },
+    "karatsuba.txt": {
+      "bytes": 130,
+      "lines": 2,
+      "sha256": "e3b2adfac6969674314850915cc4cfc2e5d08ffdc487358c44332776e8cc87ab"
+    },
+    "knapsack-big.txt": {
+      "bytes": 21379,
+      "lines": 2001,
+      "sha256": "feea27dc7a193d868f3ebc0de99183ca86d7fc58be62dcd7799933fd417a5337"
+    },
+    "knapsack-small.txt": {
+      "bytes": 933,
+      "lines": 101,
+      "sha256": "2dedc4dd5d4115b8e49944f3187a37d9a0f927ba2a9fe669cdb383598ce27eee"
+    },
+    "median.txt": {
+      "bytes": 48896,
+      "lines": 10000,
+      "sha256": "1c8200fe64dccc24cbfb865835e16ef2986a8790b025c77bf3fb1ec3df779dc3"
+    },
+    "min-cut.txt": {
+      "bytes": 24755,
+      "lines": 200,
+      "sha256": "b3fdf266cfb66e0cb8b4afd07c9ea0f8de09f28d1936053063ade9dcb5dbd2ca"
+    },
+    "mst.txt": {
+      "bytes": 36024,
+      "lines": 2500,
+      "sha256": "6ac26c5be7cd6ffd1338f609fb1d81758b3ada5b93673d399f631eb77a42bc75"
+    },
+    "mwis.txt": {
+      "bytes": 6912,
+      "lines": 1001,
+      "sha256": "4682c9685d5b1bcb0b85eb9aebb92a956f01673e6b993b72bcc8f8d43357e1ee"
+    },
+    "quicksort.txt": {
+      "bytes": 58841,
+      "lines": 10000,
+      "sha256": "ef1c49d45f5e0b6a95450bbc4dab0ae90d3eb3294485b22a72613eb0cf1af46b"
+    },
+    "scc-1.txt": {
+      "bytes": 157167,
+      "lines": 16001,
+      "sha256": "aa314c51983585f398c974859f7bb76fde83ece283efc6850465bef38c0a8d49"
+    },
+    "scc-2.txt": {
+      "bytes": 235919,
+      "lines": 24001,
+      "sha256": "2f7c30306060f9f1fbab1919389dfbbca6343a17c029e2cbe6b29db96636138d"
+    },
+    "scc-3.txt": {
+      "bytes": 315897,
+      "lines": 32001,
+      "sha256": "6010aaedae6acab13c05f563d20ed4722aea0929f6d89cd91616c729b63ca28d"
+    },
+    "tsp.txt": {
+      "bytes": 36005,
+      "lines": 2001,
+      "sha256": "da9b95a42b22a9bd45ae226bce2f82319f2c65b827fbd2c8e82bfb3ab3fd296d"
+    },
+    "two-sat-1.txt": {
+      "bytes": 3249,
+      "lines": 401,
+      "sha256": "e70914ad9ecfe7d31e72c9ff95c9eb3b0fd2e9bc9aeff34565d98fcd5188bf80"
+    },
+    "two-sat-2.txt": {
+      "bytes": 22262,
+      "lines": 2601,
+      "sha256": "576c40f01701469448a522471c31db9cfd883d3ce857ecf33b2492e724191851"
+    },
+    "two-sat-3.txt": {
+      "bytes": 16422,
+      "lines": 1801,
+      "sha256": "6e0bf3a74ef231b39782bce3047e39c89407bc2ef0316070262aff361cf9aaac"
+    },
+    "two-sat-4.txt": {
+      "bytes": 154212,
+      "lines": 15001,
+      "sha256": "0ce98e087616821c617c02fe864b6afd189065cbab5596e364362e03adba7724"
+    },
+    "two-sat-5.txt": {
+      "bytes": 95722,
+      "lines": 9001,
+      "sha256": "cb8fb4e9e467b27f75d985e571466deb840f7dc6c8f862117155c5b966ba3200"
+    },
+    "two-sat-6.txt": {
+      "bytes": 356938,
+      "lines": 30001,
+      "sha256": "4ac0c9234cb879829ca27b8a06ef6f9dab70a4036a3351862f11c2c235e6c004"
+    },
+    "two-sum.txt": {
+      "bytes": 12389095,
+      "lines": 1000000,
+      "sha256": "35702765b480db0c4d219e48b9a1aefc5b7d93b16ac53ceb5ed025f3424b66f4"
+    },
+    "vc-1.txt": {
+      "bytes": 2579,
+      "lines": 401,
+      "sha256": "95ba0b76898f7f1ef3d9d7e3b7715dcf5426609a367dbd99cc41e4982a3316ed"
+    },
+    "vc-2.txt": {
+      "bytes": 3473,
+      "lines": 501,
+      "sha256": "1811c899cd268112bc1c517913f27ffe4883e808491d8fd90d28f6435bc3f659"
+    },
+    "vc-3.txt": {
+      "bytes": 5531,
+      "lines": 900,
+      "sha256": "c9d217e0ba5eb387d91b84e4c23d489b0b4b863f054c93317ef34e8f8e902e0c"
+    }
+  },
+  "generator": "datasets/generate.py",
+  "parameters": {
+    "apsp": {
+      "apsp-1.txt": {
+        "edges": 5000,
+        "has_negative_cycle": false,
+        "vertices": 1000
+      },
+      "apsp-2.txt": {
+        "edges": 5000,
+        "has_negative_cycle": false,
+        "vertices": 1000
+      },
+      "apsp-3.txt": {
+        "edges": 4980,
+        "has_negative_cycle": true,
+        "vertices": 1000
+      }
+    },
+    "clustering": {
+      "edges": 33500,
+      "structure": "4 well-separated planar blobs, k=4",
+      "vertices": 500
+    },
+    "dijkstra": {
+      "edges": 2500,
+      "vertices": 200,
+      "weights": "1..10000"
+    },
+    "huffman": {
+      "symbols": 1000,
+      "weights": "floor(10^9 / i), i = 1..1000"
+    },
+    "inversions": {
+      "kind": "uniform random permutation of 1..100000",
+      "vertices": 100000
+    },
+    "karatsuba": {
+      "note": "the two 64-digit operands from the problem statement"
+    },
+    "knapsack": {
+      "big": {
+        "capacity": 2000000,
+        "items": 2000
+      },
+      "small": {
+        "capacity": 10000,
+        "items": 100
+      }
+    },
+    "median": {
+      "count": 10000,
+      "range": "0..10000"
+    },
+    "min-cut": {
+      "kind": "two dense clusters joined by 14 edges",
+      "planted_cross_edges": 14,
+      "vertices": 200
+    },
+    "mst": {
+      "edges": 2499,
+      "vertices": 500,
+      "weights": "1..1000000"
+    },
+    "mwis": {
+      "nodes": 1000,
+      "weights": "1..1000000"
+    },
+    "quicksort": {
+      "count": 10000,
+      "kind": "10000 distinct integers drawn from 1..100000"
+    },
+    "scc": {
+      "scc-1.txt": {
+        "edges": 16000,
+        "planted_component_sizes": [
+          4000,
+          2000,
+          1000,
+          500,
+          300,
+          150,
+          40,
+          10
+        ]
+      },
+      "scc-2.txt": {
+        "edges": 24000,
+        "planted_component_sizes": [
+          3000,
+          2500,
+          1500,
+          700,
+          200,
+          60,
+          30,
+          10
+        ]
+      },
+      "scc-3.txt": {
+        "edges": 32000,
+        "planted_component_sizes": [
+          5000,
+          1500,
+          800,
+          400,
+          200,
+          70,
+          25,
+          5
+        ]
+      }
+    },
+    "tsp": {
+      "cities": 2000,
+      "square": "[0,1] x [0,1]"
+    },
+    "two-sat": {
+      "two-sat-1.txt": {
+        "clauses": 400,
+        "planted_satisfiable": true,
+        "variables": 250
+      },
+      "two-sat-2.txt": {
+        "clauses": 2600,
+        "planted_satisfiable": false,
+        "variables": 500
+      },
+      "two-sat-3.txt": {
+        "clauses": 1800,
+        "planted_satisfiable": true,
+        "variables": 1200
+      },
+      "two-sat-4.txt": {
+        "clauses": 15000,
+        "planted_satisfiable": false,
+        "variables": 3000
+      },
+      "two-sat-5.txt": {
+        "clauses": 9000,
+        "planted_satisfiable": true,
+        "variables": 6000
+      },
+      "two-sat-6.txt": {
+        "clauses": 30000,
+        "planted_satisfiable": true,
+        "variables": 20000
+      }
+    },
+    "two-sum": {
+      "count": 1000000,
+      "range": "[-10^11, 10^11], all distinct"
+    },
+    "vertex-cover": {
+      "vc-1.txt": {
+        "edges": 400,
+        "vertices": 150
+      },
+      "vc-2.txt": {
+        "bipartite": "1..100 vs 101..200",
+        "edges": 500,
+        "vertices": 200
+      },
+      "vc-3.txt": {
+        "edges": 899,
+        "structure": "two 25-cliques plus a sparse connected remainder",
+        "vertices": 250
+      }
+    }
+  },
+  "prng": "xorshift64 with per-dataset fixed seeds and rejection sampling"
+}
