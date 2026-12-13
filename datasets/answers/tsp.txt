@@ -1,0 +1,2 @@
+nearest-neighbor: 41.0899
+2-opt: 35.7990
