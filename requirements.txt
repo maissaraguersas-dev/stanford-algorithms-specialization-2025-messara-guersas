@@ -1,0 +1,12 @@
+# Runtime dependencies for the solvers and tooling.
+# The Python solutions use only the standard library, except:
+#   - numpy accelerates the exact DP for the large knapsack instance
+#     (2000 items, capacity 2,000,000 -> a 2000 x 2,000,001 table).
+#   - weasyprint/reportlab render certificate/certificate.html to PDF
+#     (weasyprint preferred; reportlab used automatically as fallback).
+# Development dependencies:
+#   - pytest runs the test suite in every assignment folder.
+numpy>=1.24
+weasyprint>=60
+reportlab>=4.0
+pytest>=7.0
