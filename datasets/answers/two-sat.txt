@@ -1,0 +1,6 @@
+two-sat-1: 1
+two-sat-2: 0
+two-sat-3: 1
+two-sat-4: 0
+two-sat-5: 1
+two-sat-6: 1
